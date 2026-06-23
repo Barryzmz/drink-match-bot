@@ -1,0 +1,16 @@
+{
+  "name": "drink-match-bot",
+  "version": "1.0.0",
+  "description": "手搖飲推薦機器人 - 根據使用者的口味、心情、天氣等偏好推薦適合的手搖飲品",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": ["chatbot", "drink", "recommendation"],
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.86.2",
+    "dotenv": "^16.5.0",
+    "readline": "^1.3.0"
+  }
+}
