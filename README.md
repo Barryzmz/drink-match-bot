@@ -53,14 +53,6 @@ OPENAI_API_KEY=your-api-key-here
 npm start
 ```
 
-### 4. 跑測試對話
-
-```bash
-node test-conversation.js
-```
-
-此腳本會自動送出 6 輪測試訊息，並將對話紀錄儲存至 `db/history.json`。
-
 ## 測試對話紀錄
 
 ### 第 1 輪
@@ -149,7 +141,6 @@ AI：
 drink-match-bot/
 ├── main.js              # 主程式（ChatManager + CLI 互動）
 ├── config.js            # 設定檔（system prompt、API 設定）
-├── test-conversation.js # 自動化測試對話腳本
 ├── package.json
 ├── .env.example         # 環境變數範例
 ├── db/
